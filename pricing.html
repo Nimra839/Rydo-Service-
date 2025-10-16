@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rydo — Pricing</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Common CSS -->
+  <link rel="stylesheet" href="common.css">
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="pricing.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <!-- ✅ VIDEO HERO SECTION (Rydo Services replaced with video) -->
+  <section class="contact-video-section">
+    <video class="contact-video" autoplay muted loop playsinline>
+      <source src="/images/banner 3 copy.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <main>
+    <section class="pricing-section" id="pricingSection">
+      <div class="pricing-top" data-aos="fade-up">
+        <div class="p-sub"><span class="mini-ico">🚘</span> OUR PRICING</div>
+        <h2 class="p-hero">WELCOME</h2>
+        <p class="p-desc">We provide best services all over Pakistan</p>
+      </div>
+
+      <div class="cards-wrap" data-aos="fade-up" data-aos-delay="100">
+        <article class="card">
+          <div class="car-img"><img src="/images/economy.png" alt="Economy car"></div>
+          <h4>ECONOMY CLASS</h4>
+          <p class="card-text">Budget-friendly rides without compromising on comfort.</p>
+          <div class="price"><span class="amount">$0.25</span><small>/ Per KM</small></div>
+          <a href="booknow.html" class="btn card-btn">BOOK NOW</a>
+        </article>
+
+        <article class="card card-pop">
+          <div class="ribbon">POPULAR</div>
+          <div class="car-img"><img src="/images/standard.png" alt="Standard car"></div>
+          <h4>STANDARD CLASS</h4>
+          <p class="card-text">More space and extra comfort — great for everyday rides.</p>
+          <div class="price"><span class="amount">$0.50</span><small>/ Per KM</small></div>
+          <a href="booknow.html" class="btn card-btn primary">BOOK NOW</a>
+        </article>
+
+        <article class="card">
+          <div class="car-img"><img src="/images/home page.png" alt="Business car"></div>
+          <h4>BUSINESS CLASS</h4>
+          <p class="card-text">Premium experience and extra amenities for important journeys.</p>
+          <div class="price"><span class="amount">$1.00</span><small>/ Per KM</small></div>
+          <a href="booknow.html" class="btn card-btn">BOOK NOW</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-banner" data-aos="fade-up" data-aos-delay="200">
+      <div class="promo-inner">
+        <div class="promo-left">
+          <h3>Book your taxi with <strong>RYDO</strong></h3>
+          <p class="muted">Fast booking, trained drivers and transparent pricing. Your ride — right on time.</p>
+          <div class="promo-cta">
+            <a href="booknow.html" class="btn primary">Book your ride</a>
+            <a href="#" class="btn ghost">Download the app</a>
+          </div>
+        </div>
+        <div class="promo-right">
+          <img src="/images/banner.jpeg" alt="Banner cars">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <!-- LIBRARIES -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- COMMON SCRIPT -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      fetch("navbar.html")
+        .then(res => res.text())
+        .then(html => document.getElementById("navbar").innerHTML = html);
+      fetch("footer.html")
+        .then(res => res.text())
+        .then(html => document.getElementById("footer").innerHTML = html);
+      AOS.init();
+    });
+  </script>
+
+  <!-- PAGE SCRIPT -->
+  <script src="pricing.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

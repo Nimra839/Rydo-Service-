@@ -1,0 +1,81 @@
+* { box-sizing: border-box }
+html, body { height: 100%; margin: 0; font-family: 'Poppins', sans-serif; background: #fff; color: #111; }
+
+/* center wrapper */
+.booking-wrap { padding: 80px 20px; display: flex; justify-content: center; }
+.booking-card {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 30px;
+  align-items: center;
+  background: transparent;
+}
+
+/* LEFT: form card */
+.booking-left {
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 14px 60px rgba(6,24,70,0.12);
+}
+.booking-kicker {
+  background: #007bff; color: #fff; display: inline-block; padding: 8px 12px; border-radius: 8px; font-weight: 700; margin-bottom: 18px; font-size: 13px;
+}
+
+.booking-form .input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.booking-form input, .booking-form select {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(6,24,70,0.06);
+  font-size: 14px;
+}
+
+.booking-form input[type="datetime-local"] { padding: 10px 14px }
+
+/* reserve button */
+.btn-reserve {
+  margin-top: 16px;
+  background: linear-gradient(90deg,#007bff,#00c6ff);
+  color: #fff; padding: 12px 18px; border-radius: 8px; border: 0; font-weight: 700; cursor: pointer;
+  width: 100%;
+  box-shadow: 0 12px 30px rgba(0,123,255,0.12);
+}
+
+/* RIGHT: taxi visual */
+.booking-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.book-top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.book-label { font-weight: 700; color: #333 }
+.book-label span { background: #007bff; color: #fff; padding: 6px 10px; border-radius: 8px; margin-left: 8px }
+.book-phone { font-size: 32px; color: #007bff; font-weight: 900 }
+
+/* car image */
+.car-visual img {
+  width: 320px;
+  transform: rotate(-20deg);
+  filter: drop-shadow(0 18px 40px rgba(0,0,0,0.18));
+}
+
+/* responsive */
+@media (max-width:980px) {
+  .booking-card { grid-template-columns: 1fr }
+  .car-visual img { width: 260px; transform: rotate(-10deg) }
+  .booking-left { order: 2 }
+  .booking-right { order: 1 }
+}

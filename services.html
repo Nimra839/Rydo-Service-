@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rydo — Services</title>
+
+  <!-- Common CSS -->
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="services.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar (fetched dynamically) -->
+  <div id="navbar"></div>
+
+  <!-- VIDEO SECTION -->
+  <section class="video-section reveal">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="/images/Rydo Banner 05.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay">
+      <h1 class="video-heading">Experience Premium Rydo Services</h1>
+      <p class="video-sub">Reliable, Comfortable, and Fast Ride Solutions</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+
+    <div class="service-row reveal">
+      <div class="service-left">
+        <h2 class="service-title">City Rides</h2>
+        <p class="service-desc">
+          Fast and affordable rides across your city with top-rated drivers.
+        </p>
+        <ul class="service-list">
+          <li>Instant Booking</li>
+          <li>Real-time Tracking</li>
+          <li>24/7 Availability</li>
+        </ul>
+      </div>
+      <div class="service-right">
+        <img src="/images/plane.png" alt="City Ride Car" class="car-image">
+      </div>
+    </div>
+
+    <div class="service-row reveal">
+      <div class="service-left">
+        <h2 class="service-title">Airport Transfers</h2>
+        <p class="service-desc">
+          Smooth airport pickups and drop-offs with professional drivers.
+        </p>
+        <ul class="service-list">
+          <li>On-time Pickup</li>
+          <li>Luggage Assistance</li>
+          <li>Comfortable Vehicles</li>
+        </ul>
+      </div>
+      <div class="service-right">
+        <img src="/images/services 03.png" alt="Airport Transfer Car" class="car-image">
+      </div>
+    </div>
+
+    <div class="service-row reveal">
+      <div class="service-left">
+        <h2 class="service-title">Corporate Travel</h2>
+        <p class="service-desc">
+          Premium travel services for businesses and executives.
+        </p>
+        <ul class="service-list">
+          <li>Professional Chauffeurs</li>
+          <li>Business-class Cars</li>
+          <li>Easy Monthly Billing</li>
+        </ul>
+      </div>
+      <div class="service-right">
+        <img src="/images/services 04.png" alt="Corporate Travel Car" class="car-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (fetched dynamically) -->
+  <div id="footer"></div>
+
+  <!-- Scroll Animation -->
+  <script>
+    const reveals = document.querySelectorAll(".reveal");
+
+    function revealOnScroll() {
+      for (let i = 0; i < reveals.length; i++) {
+        const windowHeight = window.innerHeight;
+        const elementTop = reveals[i].getBoundingClientRect().top;
+        const elementVisible = 120;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add("active");
+        } else {
+          reveals[i].classList.remove("active");
+        }
+      }
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+
+  <!-- Fetch Navbar & Footer -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      fetch("navbar.html")
+        .then(res => res.text())
+        .then(data => (document.getElementById("navbar").innerHTML = data));
+      fetch("footer.html")
+        .then(res => res.text())
+        .then(data => (document.getElementById("footer").innerHTML = data));
+    });
+  </script>
+</body>
+</html>

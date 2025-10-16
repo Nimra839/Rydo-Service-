@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rydo — Sign Up</title>
+
+  <!-- Fonts + AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Common Navbar & Footer CSS -->
+  <link rel="stylesheet" href="navbar-footer.css">
+  <!-- Signup CSS -->
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <!-- MAIN CONTENT -->
+  <main class="page" id="top">
+    <section class="form-wrap" data-aos="fade-up">
+      <div class="form-card">
+        <h2 class="form-title">Sign Up / Contact</h2>
+
+        <form id="signupForm" class="form-grid">
+          <div class="field">
+            <label>Subject</label>
+            <input type="text" placeholder="Enter subject" name="subject">
+          </div>
+
+          <div class="field">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" name="fullname">
+          </div>
+
+          <div class="field">
+            <label>Country</label>
+            <input type="text" placeholder="Select country" name="country">
+          </div>
+
+          <div class="field">
+            <label>Language</label>
+            <input type="text" placeholder="Select your language" name="language">
+          </div>
+
+          <div class="field">
+            <label>Service</label>
+            <input type="text" placeholder="Select service" name="service">
+          </div>
+
+          <div class="field">
+            <label>Phone number</label>
+            <div class="phone-row">
+              <select name="phone_code" class="phone-code">
+                <option value="+92">+92</option>
+                <option value="+1">+1</option>
+                <option value="+44">+44</option>
+              </select>
+              <input type="tel" placeholder="Phone number" name="phone">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Email address</label>
+            <input type="email" placeholder="Enter email" name="email">
+          </div>
+
+          <div class="field full">
+            <label>Comment</label>
+            <textarea placeholder="Leave a comment" name="comment" rows="5"></textarea>
+          </div>
+
+          <div class="field file-field">
+            <label>File upload</label>
+            <div class="file-grid">
+              <div class="file-box" tabindex="0">+</div>
+              <div class="file-box" tabindex="0">+</div>
+              <div class="file-box" tabindex="0">+</div>
+            </div>
+          </div>
+
+          <div class="field full center">
+            <button type="submit" class="btn-primary">Submit</button>
+            <p class="small-note">Visit our <a href="#">Privacy Policy</a> to learn how we collect, use and share personal information.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="signup.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      fetch("navbar.html").then(res => res.text()).then(html => {
+        document.getElementById("navbar").innerHTML = html;
+      });
+      fetch("footer.html").then(res => res.text()).then(html => {
+        document.getElementById("footer").innerHTML = html;
+      });
+    });
+  </script>
+</body>
+</html>

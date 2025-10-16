@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rydo — Book Now</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Common navbar + footer CSS -->
+  <link rel="stylesheet" href="common.css">
+  <!-- Page-specific CSS -->
+  <link rel="stylesheet" href="booknow.css">
+</head>
+<body>
+
+  <!-- Shared Navbar -->
+  <div id="navbar"></div>
+
+  <main class="book-page">
+    <section class="booking-wrap" data-aos="fade-up">
+      <div class="booking-card">
+        <div class="booking-left">
+          <div class="booking-kicker">ONLINE BOOKING YOUR TAXI</div>
+
+          <form id="bookingForm" class="booking-form">
+            <div class="input-grid">
+              <input type="text" placeholder="First name" name="first">
+              <input type="text" placeholder="Last name" name="last">
+              <input type="email" placeholder="Email address" name="email">
+              <input type="tel" placeholder="Phone number" name="phone">
+              <select name="from">
+                <option>From Destination</option>
+                <option>Location A</option>
+                <option>Location B</option>
+              </select>
+              <select name="to">
+                <option>To Destination</option>
+                <option>Location A</option>
+                <option>Location B</option>
+              </select>
+              <input type="datetime-local" name="when">
+            </div>
+
+            <button class="btn-reserve" type="submit">MAKE RESERVATION</button>
+          </form>
+        </div>
+
+        <div class="booking-right" data-aos="zoom-in">
+          <div class="book-top">
+            <div class="book-label">BOOK <span>YOUR RIDE</span> HERE</div>
+            <div class="book-phone">022 777 788</div>
+          </div>
+
+          <div class="car-visual">
+            <img src="/images/book now taxi.png" alt="taxi" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="footer"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="booknow.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
