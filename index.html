@@ -8,13 +8,49 @@
 </head>
 <body>
 
-  <div id="navbar"></div>
+  <div id="navbar" style="width:100%; background-color:#222; color:#fff; padding:15px; text-align:center; font-size:18px; font-weight:bold; transition:background 0.3s;">
+  Rydo Service
+</div>
 
-  <!-- Main Content Start -->
-  <section class="hero">
-    <h1>Welcome to Our Website</h1>
-    <p>Your trusted platform for booking and tracking.</p>
-  </section>
+<!-- Main Content Start -->
+<section class="hero" style="display:flex; flex-direction:column; justify-content:center; align-items:center; height:80vh; background:linear-gradient(135deg, #007bff, #00d4ff); color:#fff; text-align:center; transition:all 0.3s;">
+  <h1 style="font-size:clamp(28px, 5vw, 48px); margin-bottom:10px; transition:transform 0.3s;">
+    Welcome to Our Website
+  </h1>
+  <p style="font-size:clamp(16px, 2vw, 20px); max-width:600px; transition:color 0.3s;">
+    Your trusted platform for booking and tracking.
+  </p>
+</section>
+
+<script>
+  // Navbar hover effect
+  const navbar = document.getElementById("navbar");
+  navbar.addEventListener("mouseenter", () => {
+    navbar.style.backgroundColor = "#444";
+  });
+  navbar.addEventListener("mouseleave", () => {
+    navbar.style.backgroundColor = "#222";
+  });
+
+  // Text hover effects
+  const heading = document.querySelector(".hero h1");
+  const para = document.querySelector(".hero p");
+
+  heading.addEventListener("mouseenter", () => {
+    heading.style.transform = "scale(1.05)";
+  });
+  heading.addEventListener("mouseleave", () => {
+    heading.style.transform = "scale(1)";
+  });
+
+  para.addEventListener("mouseenter", () => {
+    para.style.color = "#e0f7ff";
+  });
+  para.addEventListener("mouseleave", () => {
+    para.style.color = "#fff";
+  });
+</script>
+
   <!-- Main Content End -->
 
   <div id="footer"></div>
